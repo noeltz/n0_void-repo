@@ -1,8 +1,8 @@
 # Template file for 'xdg-desktop-portal-umbriel'
 pkgname=xdg-desktop-portal-umbriel
-version=20261206145240
+version=20261208172640
 revision=1
-_commit=62bb04560bd8a073049259c130533ac8d3126607
+_commit=605ae52badf5895c9c7d9fc577fb152f2aed5896
 wrksrc="${pkgname}-${_commit}"
 build_style=meson
 configure_args="-Dpicker=true"
@@ -19,7 +19,7 @@ license="MIT"
 homepage="https://github.com/noctalia-dev/xdg-desktop-portal-umbriel"
 changelog="https://github.com/noctalia-dev/xdg-desktop-portal-umbriel/commits/main/"
 distfiles="https://github.com/noctalia-dev/xdg-desktop-portal-umbriel/archive/${_commit}.tar.gz"
-checksum=c71e3073ae517d766ca3edd370e6b3aa70e8ca82a19e784a2577fd71432894bc
+checksum=e835c1ba9bb2f4d86c7a016a2de9034ccda315569d0dbfc74c829003e70c2b46
 
 # Upstream has no tagged releases; repoman tracks commits and refreshes checksums.
 _n0_source=git-head

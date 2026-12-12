@@ -1,5 +1,5 @@
 pkgname=openai-codex
-version=0.177.1
+version=0.177.3
 revision=1
 archs="x86_64"
 short_desc="OpenAI Codex CLI"
@@ -7,7 +7,7 @@ maintainer="noeltz <https://github.com/noeltz>"
 license="Apache-2.0"
 homepage="https://openai.com/codex/"
 distfiles="https://github.com/openai/codex/releases/download/rust-v${version}/codex-x86_64-unknown-linux-musl.tar.gz"
-checksum=0304e5c3ff83b47a2aa6ba64799b9c5fcbb94ade19c6129afa10b64900e154d5
+checksum=bd983f2a0525cef736287e86eccc741b51867252eea891ecc2967ad6c83e191a
 
 _n0_source=github-release
 _n0_repo=openai/codex

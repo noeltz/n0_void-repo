@@ -1,7 +1,7 @@
 pkgname=noctalia-greeter
-version=20261214235420
+version=20261216081540
 revision=1
-_commit=b8bf7b67e4d7a0c121927866941a4a6dccc18f40
+_commit=6d716f5026b3144a5e2feeaa246008e8e10dcaa1
 wrksrc="noctalia-greeter-${_commit}"
 
 _n0_source=git-head
@@ -16,7 +16,7 @@ license="MIT"
 homepage="https://github.com/noctalia-dev/noctalia-greeter"
 
 distfiles="https://github.com/noctalia-dev/noctalia-greeter/archive/${_commit}.tar.gz"
-checksum=79321f96eeba1aa477ea5bd4916b3503d1c88f665e3bf2b4f8a1a25519cbc932
+checksum=0aaa9884edade651b37b63f6253ac11938fbee7c783582e0a549e0949ff89849
 
 hostmakedepends="meson ninja pkg-config git"
 
